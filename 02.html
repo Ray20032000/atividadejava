@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- DOM - Document Object Model-->
+    <p id="texto"></p>
+    <button onclick="digitar()" id="botao">Clica aqui</button>
+    <input type="text" id="input" value="">
+
+
+     <script>
+        
+        function digitar() {
+            var textin = document.getElementById("input").value 
+            document.getElementById("texto").innerHTML = textin
+        }
+
+    
+     </script>
+</body>
+</html>

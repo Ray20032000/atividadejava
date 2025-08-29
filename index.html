@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- DOM - Document Object Model-->
+     <p id="texto"> Calopsitas são legais</p>
+     <button onclick="mudarCor()" id="botao">Clica aqui</button>
+
+     <input onkeyup="digitar()" type="text" id="input" value="">
+
+     <script>
+
+        function digitar() {
+            var textin = document.getElementById("input").value 
+            document.getElementById("texto").innerHTML = textin
+        }
+
+
+        function mudarCor() {
+         document.getElementById("texto").style.color = "purple"
+         document.getElementById("texto").innerHTML = "Palmeiras não tem mundial"
+        var opa = document.getElementById("texto").innerHTML
+        alert(opa)        
+        }
+        
+     </script>
+</body>
+</html>

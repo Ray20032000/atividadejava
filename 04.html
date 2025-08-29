@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- DOM - Document Object Model-->
+
+
+        <p id="texto">StrayKids lideres da quarta geração</p>
+        <p id="textin">Stray Kids, melhor boyband</p>
+        <p id="textones">Stray Kids meus favs</p>
+          <button onclick="butaoClicado()" id="butaoClicado">Clica aqui</button>
+
+     <script>
+
+        function butaoClicado() {
+            var texto = document.getElementById("texto").innerHTML
+            var textin = document.getElementById("textin").innerHTML
+            var textones = document.getElementById("textones").innerHTML
+            console.log(texto, ",", textin, ",", textones)
+        }
+
+     </script>
+</body>
+</html>
